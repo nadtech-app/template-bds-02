@@ -1,0 +1,49 @@
+[
+  {
+    "handle": "biet-thu-nha-pho",
+    "title": "Biệt thự - Nhà phố",
+    "projects": [
+      "nha-hien-dai-1-tang-tai-da-nang-to-am-ly-tuong-cho-gia-dinh",
+      "thiet-ke-nha-hien-dai-va-sang-trong-tai-da-nang",
+      "thanh-house-to-am-hien-dai-3-phong-ngu-cho-cap-doi-tre-tai-quang-tri",
+      "a-stay-in-cici-quang-cong-tp-hue",
+      "garden-house-1-to-am-nghi-duong-xanh-mat-tai-tay-ninh-danh-cho-vo-chong-tre",
+      "thanhtu-house-1-noi-kien-tao-mot-to-am-thoi-thuong-trong-dang-hinh-co-dien",
+      "p-anh-house-dang-cap-trong-thiet-ke-nha-sang-xin-min",
+      "linh-s-house-du-an-danh-cho-gia-dinh-tre",
+      "1-mau-thiet-ke-nha-khien-ban-phai-me-man"
+    ]
+  },
+  {
+    "handle": "du-an",
+    "title": "Dự án",
+    "projects": [
+      "nha-hien-dai-1-tang-tai-da-nang-to-am-ly-tuong-cho-gia-dinh",
+      "thiet-ke-nha-hien-dai-va-sang-trong-tai-da-nang",
+      "thanh-house-to-am-hien-dai-3-phong-ngu-cho-cap-doi-tre-tai-quang-tri",
+      "a-stay-in-cici-quang-cong-tp-hue",
+      "garden-house-1-to-am-nghi-duong-xanh-mat-tai-tay-ninh-danh-cho-vo-chong-tre",
+      "thanhtu-house-1-noi-kien-tao-mot-to-am-thoi-thuong-trong-dang-hinh-co-dien",
+      "p-anh-house-dang-cap-trong-thiet-ke-nha-sang-xin-min",
+      "linh-s-house-du-an-danh-cho-gia-dinh-tre",
+      "1-mau-thiet-ke-nha-khien-ban-phai-me-man"
+    ]
+  },
+  {
+    "handle": "hotel-homestay",
+    "title": "Hotel – Homestay",
+    "projects": [
+      "a-stay-in-cici-quang-cong-tp-hue"
+    ]
+  },
+  {
+    "handle": "nha-hang-coffee",
+    "title": "Nhà hàng – Coffee",
+    "projects": []
+  },
+  {
+    "handle": "office-apartment",
+    "title": "Office – Apartment",
+    "projects": []
+  }
+]
