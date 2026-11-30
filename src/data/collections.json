@@ -1,0 +1,1461 @@
+[
+  {
+    "handle": "ban-an",
+    "title": "Bàn ăn",
+    "groupTitle": "Phòng ăn",
+    "subcollections": [
+      {
+        "handle": "bo-ban-ghe-an",
+        "title": "Bộ bàn ghế ăn"
+      },
+      {
+        "handle": "ban-an",
+        "title": "Bàn ăn"
+      },
+      {
+        "handle": "ghe-ban-an",
+        "title": "Ghế bàn ăn"
+      },
+      {
+        "handle": "ban-ghe-bar",
+        "title": "Bàn & Ghế Bar"
+      },
+      {
+        "handle": "tu-phong-an",
+        "title": "Tủ phòng ăn"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": []
+  },
+  {
+    "handle": "ban-cong-san-vuon",
+    "title": "Ban công - Sân vườn",
+    "groupTitle": "Danh mục sản phẩm",
+    "subcollections": [
+      {
+        "handle": "phong-an",
+        "title": "Phòng ăn"
+      },
+      {
+        "handle": "phong-khach",
+        "title": "Phòng khách"
+      },
+      {
+        "handle": "phong-ngu",
+        "title": "Phòng ngủ"
+      },
+      {
+        "handle": "phong-tam",
+        "title": "Phòng tắm"
+      },
+      {
+        "handle": "phong-lam-viec",
+        "title": "Phòng làm việc"
+      },
+      {
+        "handle": "sanh-loi-vao",
+        "title": "Sảnh - Lối vào"
+      },
+      {
+        "handle": "ban-cong-san-vuon",
+        "title": "Ban công - Sân vườn"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": [
+      "qua-tang-coc-detmer-gom"
+    ]
+  },
+  {
+    "handle": "ban-ghe-bar",
+    "title": "Bàn & Ghế Bar",
+    "groupTitle": "Phòng ăn",
+    "subcollections": [
+      {
+        "handle": "bo-ban-ghe-an",
+        "title": "Bộ bàn ghế ăn"
+      },
+      {
+        "handle": "ban-an",
+        "title": "Bàn ăn"
+      },
+      {
+        "handle": "ghe-ban-an",
+        "title": "Ghế bàn ăn"
+      },
+      {
+        "handle": "ban-ghe-bar",
+        "title": "Bàn & Ghế Bar"
+      },
+      {
+        "handle": "tu-phong-an",
+        "title": "Tủ phòng ăn"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": []
+  },
+  {
+    "handle": "ban-lam-viec",
+    "title": "Bàn làm việc",
+    "groupTitle": "Phòng làm việc",
+    "subcollections": [
+      {
+        "handle": "ban-lam-viec",
+        "title": "Bàn làm việc"
+      },
+      {
+        "handle": "ghe-lam-viec",
+        "title": "Ghế làm việc"
+      },
+      {
+        "handle": "gia-sach-ke-treo",
+        "title": "Giá sách & Kệ treo"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Thương hiệu",
+        "options": [
+          "Wolf Arch"
+        ]
+      },
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Loại sản phẩm",
+        "options": [
+          "Bàn làm việc"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": []
+  },
+  {
+    "handle": "ban",
+    "title": "Bàn",
+    "groupTitle": "Phòng khách",
+    "subcollections": [
+      {
+        "handle": "sofa",
+        "title": "Sofa"
+      },
+      {
+        "handle": "ghe-banh-ghe-don",
+        "title": "Ghế bành & Ghế đôn"
+      },
+      {
+        "handle": "ban",
+        "title": "Bàn"
+      },
+      {
+        "handle": "ke-tv",
+        "title": "Kệ TV"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": []
+  },
+  {
+    "handle": "bo-ban-ghe-an",
+    "title": "Bộ bàn ghế ăn",
+    "groupTitle": "Phòng ăn",
+    "subcollections": [
+      {
+        "handle": "bo-ban-ghe-an",
+        "title": "Bộ bàn ghế ăn"
+      },
+      {
+        "handle": "ban-an",
+        "title": "Bàn ăn"
+      },
+      {
+        "handle": "ghe-ban-an",
+        "title": "Ghế bàn ăn"
+      },
+      {
+        "handle": "ban-ghe-bar",
+        "title": "Bàn & Ghế Bar"
+      },
+      {
+        "handle": "tu-phong-an",
+        "title": "Tủ phòng ăn"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": []
+  },
+  {
+    "handle": "collections/all",
+    "title": "Tất cả sản phẩm",
+    "groupTitle": "Danh mục sản phẩm",
+    "subcollections": [
+      {
+        "handle": "phong-an",
+        "title": "Phòng ăn"
+      },
+      {
+        "handle": "phong-khach",
+        "title": "Phòng khách"
+      },
+      {
+        "handle": "phong-ngu",
+        "title": "Phòng ngủ"
+      },
+      {
+        "handle": "phong-tam",
+        "title": "Phòng tắm"
+      },
+      {
+        "handle": "phong-lam-viec",
+        "title": "Phòng làm việc"
+      },
+      {
+        "handle": "sanh-loi-vao",
+        "title": "Sảnh - Lối vào"
+      },
+      {
+        "handle": "ban-cong-san-vuon",
+        "title": "Ban công - Sân vườn"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Thương hiệu",
+        "options": [
+          "Vandborg",
+          "Zarah",
+          "Provence",
+          "Maribo",
+          "Maria",
+          "Como",
+          "Kimmy",
+          "Tommy",
+          "Takayama",
+          "HUDSON",
+          "Wolf Arch"
+        ]
+      },
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Loại sản phẩm",
+        "options": [
+          "Hotel - Homestays",
+          "Biệt thự - Nhà phố",
+          "Bàn làm việc",
+          "Giường ngủ",
+          "Bàn Cà Phê",
+          "Ghế Thư Giãn",
+          "Sofa",
+          "Sofa Đơn",
+          "Sofa giường",
+          "Bộ bàn ăn"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": [
+      "qua-tang-coc-detmer-gom"
+    ]
+  },
+  {
+    "handle": "ghe-ban-an",
+    "title": "Ghế bàn ăn",
+    "groupTitle": "Phòng ăn",
+    "subcollections": [
+      {
+        "handle": "bo-ban-ghe-an",
+        "title": "Bộ bàn ghế ăn"
+      },
+      {
+        "handle": "ban-an",
+        "title": "Bàn ăn"
+      },
+      {
+        "handle": "ghe-ban-an",
+        "title": "Ghế bàn ăn"
+      },
+      {
+        "handle": "ban-ghe-bar",
+        "title": "Bàn & Ghế Bar"
+      },
+      {
+        "handle": "tu-phong-an",
+        "title": "Tủ phòng ăn"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": []
+  },
+  {
+    "handle": "ghe-banh-ghe-don",
+    "title": "Ghế bành & Ghế đôn",
+    "groupTitle": "Phòng khách",
+    "subcollections": [
+      {
+        "handle": "sofa",
+        "title": "Sofa"
+      },
+      {
+        "handle": "ghe-banh-ghe-don",
+        "title": "Ghế bành & Ghế đôn"
+      },
+      {
+        "handle": "ban",
+        "title": "Bàn"
+      },
+      {
+        "handle": "ke-tv",
+        "title": "Kệ TV"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": []
+  },
+  {
+    "handle": "ghe-lam-viec",
+    "title": "Ghế làm việc",
+    "groupTitle": "Phòng làm việc",
+    "subcollections": [
+      {
+        "handle": "ban-lam-viec",
+        "title": "Bàn làm việc"
+      },
+      {
+        "handle": "ghe-lam-viec",
+        "title": "Ghế làm việc"
+      },
+      {
+        "handle": "gia-sach-ke-treo",
+        "title": "Giá sách & Kệ treo"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": []
+  },
+  {
+    "handle": "gia-sach-ke-treo",
+    "title": "Giá sách & Kệ treo",
+    "groupTitle": "Phòng làm việc",
+    "subcollections": [
+      {
+        "handle": "ban-lam-viec",
+        "title": "Bàn làm việc"
+      },
+      {
+        "handle": "ghe-lam-viec",
+        "title": "Ghế làm việc"
+      },
+      {
+        "handle": "gia-sach-ke-treo",
+        "title": "Giá sách & Kệ treo"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": []
+  },
+  {
+    "handle": "ke-tv",
+    "title": "Kệ TV",
+    "groupTitle": "Phòng khách",
+    "subcollections": [
+      {
+        "handle": "sofa",
+        "title": "Sofa"
+      },
+      {
+        "handle": "ghe-banh-ghe-don",
+        "title": "Ghế bành & Ghế đôn"
+      },
+      {
+        "handle": "ban",
+        "title": "Bàn"
+      },
+      {
+        "handle": "ke-tv",
+        "title": "Kệ TV"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": []
+  },
+  {
+    "handle": "khan",
+    "title": "Khăn",
+    "groupTitle": "Phòng tắm",
+    "subcollections": [
+      {
+        "handle": "khan",
+        "title": "Khăn"
+      },
+      {
+        "handle": "tham-phong-tam",
+        "title": "Thảm phòng tắm"
+      },
+      {
+        "handle": "moc-gio-dung-do",
+        "title": "Móc & Giỏ đựng đồ"
+      },
+      {
+        "handle": "rem-thanh-treo",
+        "title": "Rèm & Thanh treo"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": []
+  },
+  {
+    "handle": "khung-giuong",
+    "title": "Khung giường",
+    "groupTitle": "Phòng ngủ",
+    "subcollections": [
+      {
+        "handle": "nem",
+        "title": "Nệm"
+      },
+      {
+        "handle": "khung-giuong",
+        "title": "Khung giường"
+      },
+      {
+        "handle": "tu",
+        "title": "Tủ"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": []
+  },
+  {
+    "handle": "moc-gio-dung-do",
+    "title": "Móc & Giỏ đựng đồ",
+    "groupTitle": "Phòng tắm",
+    "subcollections": [
+      {
+        "handle": "khan",
+        "title": "Khăn"
+      },
+      {
+        "handle": "tham-phong-tam",
+        "title": "Thảm phòng tắm"
+      },
+      {
+        "handle": "moc-gio-dung-do",
+        "title": "Móc & Giỏ đựng đồ"
+      },
+      {
+        "handle": "rem-thanh-treo",
+        "title": "Rèm & Thanh treo"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": []
+  },
+  {
+    "handle": "nem",
+    "title": "Nệm",
+    "groupTitle": "Phòng ngủ",
+    "subcollections": [
+      {
+        "handle": "nem",
+        "title": "Nệm"
+      },
+      {
+        "handle": "khung-giuong",
+        "title": "Khung giường"
+      },
+      {
+        "handle": "tu",
+        "title": "Tủ"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": []
+  },
+  {
+    "handle": "phong-an",
+    "title": "Phòng ăn",
+    "groupTitle": "Phòng ăn",
+    "subcollections": [
+      {
+        "handle": "bo-ban-ghe-an",
+        "title": "Bộ bàn ghế ăn"
+      },
+      {
+        "handle": "ban-an",
+        "title": "Bàn ăn"
+      },
+      {
+        "handle": "ghe-ban-an",
+        "title": "Ghế bàn ăn"
+      },
+      {
+        "handle": "ban-ghe-bar",
+        "title": "Bàn & Ghế Bar"
+      },
+      {
+        "handle": "tu-phong-an",
+        "title": "Tủ phòng ăn"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Thương hiệu",
+        "options": [
+          "Wolf Arch"
+        ]
+      },
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Loại sản phẩm",
+        "options": [
+          "Bộ bàn ăn"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": []
+  },
+  {
+    "handle": "phong-khach",
+    "title": "Phòng khách",
+    "groupTitle": "Phòng khách",
+    "subcollections": [
+      {
+        "handle": "sofa",
+        "title": "Sofa"
+      },
+      {
+        "handle": "ghe-banh-ghe-don",
+        "title": "Ghế bành & Ghế đôn"
+      },
+      {
+        "handle": "ban",
+        "title": "Bàn"
+      },
+      {
+        "handle": "ke-tv",
+        "title": "Kệ TV"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Thương hiệu",
+        "options": [
+          "Maribo",
+          "Maria",
+          "Como",
+          "Kimmy",
+          "Tommy",
+          "Takayama",
+          "HUDSON",
+          "Wolf Arch"
+        ]
+      },
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Loại sản phẩm",
+        "options": [
+          "Bàn Cà Phê",
+          "Ghế Thư Giãn",
+          "Sofa",
+          "Sofa Đơn",
+          "Sofa giường"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": [
+      "ban-ca-phe-go-cong-nghiep-maribo-mau-go-co-hoc",
+      "ban-ca-phe-go-cong-nghiep-maria-mau-trang-w80xd50xh42-2cm",
+      "ghe-thu-gian-nhua-como-mau-vang-w77-5xd80-5xh66cm",
+      "sofa-giuong-polyester-kimmy-mau-xanh-la-nhat-w195xd98xh86-cm",
+      "sofa-bang-vai-gia-da-tommy-mau-nau-w194xd78xh84cm",
+      "sofa-don-go-cao-su-takayama-mau-nau-w79xd75-5xh73-5cm"
+    ]
+  },
+  {
+    "handle": "phong-lam-viec",
+    "title": "Phòng làm việc",
+    "groupTitle": "Phòng làm việc",
+    "subcollections": [
+      {
+        "handle": "ban-lam-viec",
+        "title": "Bàn làm việc"
+      },
+      {
+        "handle": "ghe-lam-viec",
+        "title": "Ghế làm việc"
+      },
+      {
+        "handle": "gia-sach-ke-treo",
+        "title": "Giá sách & Kệ treo"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Thương hiệu",
+        "options": [
+          "Wolf Arch",
+          "Vandborg"
+        ]
+      },
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Loại sản phẩm",
+        "options": [
+          "Bàn làm việc"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": []
+  },
+  {
+    "handle": "phong-ngu",
+    "title": "Phòng ngủ",
+    "groupTitle": "Phòng ngủ",
+    "subcollections": [
+      {
+        "handle": "nem",
+        "title": "Nệm"
+      },
+      {
+        "handle": "khung-giuong",
+        "title": "Khung giường"
+      },
+      {
+        "handle": "tu",
+        "title": "Tủ"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Thương hiệu",
+        "options": [
+          "Takayama",
+          "Provence"
+        ]
+      },
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Loại sản phẩm",
+        "options": [
+          "Giường ngủ"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": [
+      "giuong-ngu-go-cao-su-takayama-mau-nau",
+      "giuong-ngu-go-cong-nghiep-provence-mau-go-6ft"
+    ]
+  },
+  {
+    "handle": "phong-tam",
+    "title": "Phòng tắm",
+    "groupTitle": "Phòng tắm",
+    "subcollections": [
+      {
+        "handle": "khan",
+        "title": "Khăn"
+      },
+      {
+        "handle": "tham-phong-tam",
+        "title": "Thảm phòng tắm"
+      },
+      {
+        "handle": "moc-gio-dung-do",
+        "title": "Móc & Giỏ đựng đồ"
+      },
+      {
+        "handle": "rem-thanh-treo",
+        "title": "Rèm & Thanh treo"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Thương hiệu",
+        "options": [
+          "Zarah"
+        ]
+      },
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": [
+      "gio-dung-do-soi-giay-zarah-mau-go-tu-nhien-w28-5xd28-5xh25-4-cm"
+    ]
+  },
+  {
+    "handle": "rem-thanh-treo",
+    "title": "Rèm & Thanh treo",
+    "groupTitle": "Phòng tắm",
+    "subcollections": [
+      {
+        "handle": "khan",
+        "title": "Khăn"
+      },
+      {
+        "handle": "tham-phong-tam",
+        "title": "Thảm phòng tắm"
+      },
+      {
+        "handle": "moc-gio-dung-do",
+        "title": "Móc & Giỏ đựng đồ"
+      },
+      {
+        "handle": "rem-thanh-treo",
+        "title": "Rèm & Thanh treo"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": []
+  },
+  {
+    "handle": "san-pham-khuyen-mai",
+    "title": "Sản phẩm khuyến mãi",
+    "groupTitle": "",
+    "subcollections": [],
+    "filters": [
+      {
+        "title": "Thương hiệu",
+        "options": [
+          "Provence",
+          "Maribo",
+          "Maria",
+          "Como",
+          "Kimmy",
+          "Tommy",
+          "Takayama",
+          "HUDSON",
+          "Wolf Arch"
+        ]
+      },
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Loại sản phẩm",
+        "options": [
+          "Giường ngủ",
+          "Bàn Cà Phê",
+          "Ghế Thư Giãn",
+          "Sofa",
+          "Sofa Đơn",
+          "Sofa giường"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": [
+      "giuong-ngu-go-cao-su-takayama-mau-nau",
+      "giuong-ngu-go-cong-nghiep-provence-mau-go-6ft",
+      "ban-ca-phe-go-cong-nghiep-maribo-mau-go-co-hoc",
+      "ban-ca-phe-go-cong-nghiep-maria-mau-trang-w80xd50xh42-2cm",
+      "ghe-thu-gian-nhua-como-mau-vang-w77-5xd80-5xh66cm",
+      "sofa-giuong-polyester-kimmy-mau-xanh-la-nhat-w195xd98xh86-cm",
+      "sofa-bang-vai-gia-da-tommy-mau-nau-w194xd78xh84cm",
+      "sofa-don-go-cao-su-takayama-mau-nau-w79xd75-5xh73-5cm"
+    ]
+  },
+  {
+    "handle": "sanh-loi-vao",
+    "title": "Sảnh - Lối vào",
+    "groupTitle": "Danh mục sản phẩm",
+    "subcollections": [
+      {
+        "handle": "phong-an",
+        "title": "Phòng ăn"
+      },
+      {
+        "handle": "phong-khach",
+        "title": "Phòng khách"
+      },
+      {
+        "handle": "phong-ngu",
+        "title": "Phòng ngủ"
+      },
+      {
+        "handle": "phong-tam",
+        "title": "Phòng tắm"
+      },
+      {
+        "handle": "phong-lam-viec",
+        "title": "Phòng làm việc"
+      },
+      {
+        "handle": "sanh-loi-vao",
+        "title": "Sảnh - Lối vào"
+      },
+      {
+        "handle": "ban-cong-san-vuon",
+        "title": "Ban công - Sân vườn"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": []
+  },
+  {
+    "handle": "sofa",
+    "title": "Sofa",
+    "groupTitle": "Phòng khách",
+    "subcollections": [
+      {
+        "handle": "sofa",
+        "title": "Sofa"
+      },
+      {
+        "handle": "ghe-banh-ghe-don",
+        "title": "Ghế bành & Ghế đôn"
+      },
+      {
+        "handle": "ban",
+        "title": "Bàn"
+      },
+      {
+        "handle": "ke-tv",
+        "title": "Kệ TV"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": []
+  },
+  {
+    "handle": "tham-phong-tam",
+    "title": "Thảm phòng tắm",
+    "groupTitle": "Phòng tắm",
+    "subcollections": [
+      {
+        "handle": "khan",
+        "title": "Khăn"
+      },
+      {
+        "handle": "tham-phong-tam",
+        "title": "Thảm phòng tắm"
+      },
+      {
+        "handle": "moc-gio-dung-do",
+        "title": "Móc & Giỏ đựng đồ"
+      },
+      {
+        "handle": "rem-thanh-treo",
+        "title": "Rèm & Thanh treo"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": []
+  },
+  {
+    "handle": "tu-phong-an",
+    "title": "Tủ phòng ăn",
+    "groupTitle": "Phòng ăn",
+    "subcollections": [
+      {
+        "handle": "bo-ban-ghe-an",
+        "title": "Bộ bàn ghế ăn"
+      },
+      {
+        "handle": "ban-an",
+        "title": "Bàn ăn"
+      },
+      {
+        "handle": "ghe-ban-an",
+        "title": "Ghế bàn ăn"
+      },
+      {
+        "handle": "ban-ghe-bar",
+        "title": "Bàn & Ghế Bar"
+      },
+      {
+        "handle": "tu-phong-an",
+        "title": "Tủ phòng ăn"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": []
+  },
+  {
+    "handle": "tu",
+    "title": "Tủ",
+    "groupTitle": "Phòng ngủ",
+    "subcollections": [
+      {
+        "handle": "nem",
+        "title": "Nệm"
+      },
+      {
+        "handle": "khung-giuong",
+        "title": "Khung giường"
+      },
+      {
+        "handle": "tu",
+        "title": "Tủ"
+      }
+    ],
+    "filters": [
+      {
+        "title": "Mức giá",
+        "options": [
+          "Giá dưới 200.000đ",
+          "200.000đ - 700.000đ",
+          "700.000đ - 1tr đ",
+          "1tr đ - 3tr đ",
+          "3tr đ - 5tr đ",
+          "Giá trên 5tr đ"
+        ]
+      },
+      {
+        "title": "Xuất xứ",
+        "options": [
+          "Việt Nam",
+          "Mỹ",
+          "Anh",
+          "Nhật Bản"
+        ]
+      }
+    ],
+    "products": []
+  }
+]

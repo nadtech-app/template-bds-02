@@ -1,0 +1,70 @@
+[
+  {
+    "handle": "blogs/all",
+    "title": "Tất cả tin tức",
+    "type": "blog",
+    "articles": [
+      "kinh-tiet-kiem-nang-luong-trong-hanh-trinh-kien-tao-cong-trinh-xanh-viet-nam",
+      "kinh-nghiem-dong-bo-hoa-he-thong-kinh-trong-toan-cong-trinh",
+      "mat-dung-kinh-trong-kien-truc-toi-gian-xu-huong-dinh-hinh-khong-gian-duong-dai",
+      "10-thiet-ke-noi-that-biophilic-mang-den-goc-nhin-moi-ve-song-cung-thien-nhien",
+      "4-nguyen-tac-thiet-ke-noi-that-cua-nguoi-bac-au",
+      "goi-y-ung-dung-be-mat-bong-trong-khong-gian-noi-that"
+    ],
+    "emptyText": ""
+  },
+  {
+    "handle": "co-dien-tan-co-dien",
+    "title": "Cổ điển - Tân Cổ Điển",
+    "type": "blog",
+    "articles": [],
+    "emptyText": "Danh mục này đang cập nhật bài viết"
+  },
+  {
+    "handle": "minimalist-toi-gian",
+    "title": "Minimalist tối giản",
+    "type": "blog",
+    "articles": [],
+    "emptyText": "Danh mục này đang cập nhật bài viết"
+  },
+  {
+    "handle": "modern-hien-dai",
+    "title": "Modern Hiện đại",
+    "type": "blog",
+    "articles": [],
+    "emptyText": "Danh mục này đang cập nhật bài viết"
+  },
+  {
+    "handle": "tho-moc",
+    "title": "Thô Mộc",
+    "type": "blog",
+    "articles": [],
+    "emptyText": "Danh mục này đang cập nhật bài viết"
+  },
+  {
+    "handle": "tin-tuc",
+    "title": "Tin tức",
+    "type": "blog",
+    "articles": [
+      "4-nguyen-tac-thiet-ke-noi-that-cua-nguoi-bac-au",
+      "goi-y-ung-dung-be-mat-bong-trong-khong-gian-noi-that",
+      "gieng-troi-hoi-tho-thien-nhien-trong-moi-cong-trinh",
+      "nhung-cong-trinh-cao-tang-voi-ve-ngoai-an-tuong-cua-big",
+      "national-biodiversity-pavilion-chiec-cau-noi-giua-con-nguoi-va-cac-loai-sinh-vat-tren-trai-dat",
+      "hinh-tuong-rong-trong-kien-truc-di-tich-co-do-hue"
+    ],
+    "emptyText": ""
+  },
+  {
+    "handle": "dich-vu",
+    "title": "Dịch vụ",
+    "type": "service",
+    "articles": [
+      "kinh-tiet-kiem-nang-luong-trong-hanh-trinh-kien-tao-cong-trinh-xanh-viet-nam",
+      "kinh-nghiem-dong-bo-hoa-he-thong-kinh-trong-toan-cong-trinh",
+      "mat-dung-kinh-trong-kien-truc-toi-gian-xu-huong-dinh-hinh-khong-gian-duong-dai",
+      "10-thiet-ke-noi-that-biophilic-mang-den-goc-nhin-moi-ve-song-cung-thien-nhien"
+    ],
+    "emptyText": ""
+  }
+]
