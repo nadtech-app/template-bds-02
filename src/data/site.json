@@ -1,0 +1,602 @@
+{
+  "name": "Wolf Arch",
+  "logo": "/images/logo-w.webp",
+  "assets": {
+    "breadcrumb": "/images/breadcrumb.webp",
+    "aboutBg": "/images/index_about_img_bg.webp",
+    "contactBg": "/images/index-contact-bg.webp",
+    "flashSale": "/images/flash-sale.webp",
+    "noImage": "/images/noimage.webp"
+  },
+  "contact": {
+    "phone": "0859571638",
+    "phoneDisplay": "0859.571.638",
+    "email": "nad.duyna@gmail.com",
+    "zalo": "https://zalo.me/0859571638",
+    "facebook": "https://www.facebook.com/Saccapabha",
+    "description": "Chúng tôi là đơn vị hoạt động trong lĩnh vực nội thất – xây dựng “chìa khóa trao tay” các công trình dân dụng: Căn hộ chung cư, Nhà phố, Biệt thự Văn phòng, khách sạn, coffee shop, spa,…"
+  },
+  "nav": [
+    {
+      "title": "Trang chủ",
+      "href": "/",
+      "children": []
+    },
+    {
+      "title": "Giới thiệu",
+      "href": "/gioi-thieu",
+      "children": []
+    },
+    {
+      "title": "Tin tức",
+      "href": "/tin-tuc",
+      "children": [
+        {
+          "title": "Minimalist tối giản",
+          "href": "/minimalist-toi-gian",
+          "children": []
+        },
+        {
+          "title": "Modern Hiện đại",
+          "href": "/modern-hien-dai",
+          "children": []
+        },
+        {
+          "title": "Cổ điển - Tân Cổ Điển",
+          "href": "/co-dien-tan-co-dien",
+          "children": []
+        },
+        {
+          "title": "Thô Mộc",
+          "href": "/tho-moc",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Dự án",
+      "href": "/du-an",
+      "children": [
+        {
+          "title": "Biệt thự - Nhà phố",
+          "href": "/biet-thu-nha-pho",
+          "children": []
+        },
+        {
+          "title": "Nhà hàng - Coffee",
+          "href": "/nha-hang-coffee",
+          "children": []
+        },
+        {
+          "title": "Hotel - Homestay",
+          "href": "/hotel-homestay",
+          "children": []
+        },
+        {
+          "title": "Office – Apartment",
+          "href": "/office-apartment",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Sản phẩm",
+      "href": "/collections/all",
+      "children": [
+        {
+          "title": "Phòng ăn",
+          "href": "/phong-an",
+          "children": [
+            {
+              "title": "Bộ bàn ghế ăn",
+              "href": "/bo-ban-ghe-an",
+              "children": []
+            },
+            {
+              "title": "Bàn ăn",
+              "href": "/ban-an",
+              "children": []
+            },
+            {
+              "title": "Ghế bàn ăn",
+              "href": "/ghe-ban-an",
+              "children": []
+            },
+            {
+              "title": "Bàn & Ghế Bar",
+              "href": "/ban-ghe-bar",
+              "children": []
+            },
+            {
+              "title": "Tủ phòng ăn",
+              "href": "/tu-phong-an",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Phòng khách",
+          "href": "/phong-khach",
+          "children": [
+            {
+              "title": "Sofa",
+              "href": "/sofa",
+              "children": []
+            },
+            {
+              "title": "Ghế bành & Ghế đôn",
+              "href": "/ghe-banh-ghe-don",
+              "children": []
+            },
+            {
+              "title": "Bàn",
+              "href": "/ban",
+              "children": []
+            },
+            {
+              "title": "Kệ TV",
+              "href": "/ke-tv",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Phòng ngủ",
+          "href": "/phong-ngu",
+          "children": [
+            {
+              "title": "Nệm",
+              "href": "/nem",
+              "children": []
+            },
+            {
+              "title": "Khung giường",
+              "href": "/khung-giuong",
+              "children": []
+            },
+            {
+              "title": "Tủ",
+              "href": "/tu",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Phòng tắm",
+          "href": "/phong-tam",
+          "children": [
+            {
+              "title": "Khăn",
+              "href": "/khan",
+              "children": []
+            },
+            {
+              "title": "Thảm phòng tắm",
+              "href": "/tham-phong-tam",
+              "children": []
+            },
+            {
+              "title": "Móc & Giỏ đựng đồ",
+              "href": "/moc-gio-dung-do",
+              "children": []
+            },
+            {
+              "title": "Rèm & Thanh treo",
+              "href": "/rem-thanh-treo",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Phòng làm việc",
+          "href": "/phong-lam-viec",
+          "children": [
+            {
+              "title": "Bàn làm việc",
+              "href": "/ban-lam-viec",
+              "children": []
+            },
+            {
+              "title": "Ghế làm việc",
+              "href": "/ghe-lam-viec",
+              "children": []
+            },
+            {
+              "title": "Giá sách & Kệ treo",
+              "href": "/gia-sach-ke-treo",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Sảnh - Lối vào",
+          "href": "/sanh-loi-vao",
+          "children": []
+        },
+        {
+          "title": "Ban công - Sân vườn",
+          "href": "/ban-cong-san-vuon",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Dịch vụ",
+      "href": "/dich-vu",
+      "children": []
+    },
+    {
+      "title": "Xu hướng",
+      "href": "/tin-tuc",
+      "children": [
+        {
+          "title": "Giải pháp - Thiết kế",
+          "href": "/",
+          "children": []
+        },
+        {
+          "title": "Công nghệ vật liệu",
+          "href": "/",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Liên hệ",
+      "href": "/lien-he",
+      "children": []
+    },
+    {
+      "title": "FAQs",
+      "href": "/faqs",
+      "children": []
+    }
+  ],
+  "footer": {
+    "columns": [
+      {
+        "title": "Về chúng tôi",
+        "links": [
+          {
+            "title": "Giới thiệu Wolf Arch",
+            "href": "/gioi-thieu"
+          },
+          {
+            "title": "Tuyển dụng",
+            "href": "/tin-tuc"
+          },
+          {
+            "title": "Dự án đã thực hiện",
+            "href": "/"
+          }
+        ]
+      },
+      {
+        "title": "Portfolio",
+        "links": [
+          {
+            "title": "Thiết kế nội thất nhà ở",
+            "href": "/thiet-ke-noi-that-nha-o"
+          },
+          {
+            "title": "Thiết kế nhà sang trọng",
+            "href": "/thiet-ke-nha-sang-trong"
+          },
+          {
+            "title": "Thiết kế không gian thương mại",
+            "href": "/thiet-ke-khong-gian-thuong-mai"
+          },
+          {
+            "title": "Thiết kế cải tạo và phục hồi",
+            "href": "/thiet-ke-cai-tao-va-phuc-hoi"
+          }
+        ]
+      },
+      {
+        "title": "Phong cách nội thất",
+        "links": [
+          {
+            "title": "Minimalist tối giản",
+            "href": "/minimalist-toi-gian"
+          },
+          {
+            "title": "Modern Hiện đại",
+            "href": "/modern-hien-dai"
+          },
+          {
+            "title": "Cổ điển - Tân Cổ Điển",
+            "href": "/co-dien-tan-co-dien"
+          },
+          {
+            "title": "Thô Mộc",
+            "href": "/tho-moc"
+          }
+        ]
+      }
+    ],
+    "copyright": "© Bản quyền thuộc về NAD. Cung cấp bởi NAD"
+  },
+  "blogsMenu": [
+    {
+      "href": "/tin-tuc",
+      "title": "Tin tức"
+    },
+    {
+      "href": "/minimalist-toi-gian",
+      "title": "Minimalist tối giản"
+    },
+    {
+      "href": "/modern-hien-dai",
+      "title": "Modern Hiện đại"
+    },
+    {
+      "href": "/co-dien-tan-co-dien",
+      "title": "Cổ điển - Tân Cổ Điển"
+    },
+    {
+      "href": "/tho-moc",
+      "title": "Thô Mộc"
+    }
+  ],
+  "projectMenu": [
+    {
+      "href": "/biet-thu-nha-pho",
+      "title": "Biệt thự - Nhà phố"
+    },
+    {
+      "href": "/hotel-homestay",
+      "title": "Hotel – Homestay"
+    },
+    {
+      "href": "/nha-hang-coffee",
+      "title": "Nhà hàng – Coffee"
+    },
+    {
+      "href": "/office-apartment",
+      "title": "Office – Apartment"
+    }
+  ],
+  "productTabs": [
+    {
+      "title": "Hướng dẫn mua hàng",
+      "html": "<p><strong>Bước 1</strong>: Truy cập website và lựa chọn sản phẩm cần mua để mua hàng</p> <p><strong>Bước 2</strong>: Click và sản phẩm muốn mua, màn hình hiển thị ra pop up với các lựa chọn sau</p> <p>Nếu bạn muốn tiếp tục mua hàng: Bấm vào phần tiếp tục mua hàng để lựa chọn thêm sản phẩm vào giỏ hàng</p> <p>Nếu bạn muốn xem giỏ hàng để cập nhật sản phẩm: Bấm vào xem giỏ hàng</p> <p>Nếu bạn muốn đặt hàng và thanh toán cho sản phẩm này vui lòng bấm vào: Đặt hàng và thanh toán</p> <p><strong>Bước 3</strong>: Lựa chọn thông tin tài khoản thanh toán</p> <p>Nếu bạn đã có tài khoản vui lòng nhập thông tin tên đăng nhập là email và mật khẩu vào mục đã có tài khoản trên hệ thống</p> <p>Nếu bạn chưa có tài khoản và muốn đăng ký tài khoản vui lòng điền các thông tin cá nhân để tiếp tục đăng ký tài khoản. Khi có tài khoản bạn sẽ dễ dàng theo dõi được đơn hàng của mình</p> <p>Nếu bạn muốn mua hàng mà không cần tài khoản vui lòng nhấp chuột vào mục đặt hàng không cần tài khoản</p> <p><strong>Bước 4</strong>: Điền các thông tin của bạn để nhận đơn hàng, lựa chọn hình thức thanh toán và vận chuyển cho đơn hàng của mình</p> <p><strong>Bước 5</strong>: Xem lại thông tin đặt hàng, điền chú thích và gửi đơn hàng</p> <p>Sau khi nhận được đơn hàng bạn gửi chúng tôi sẽ liên hệ bằng cách gọi điện lại để xác nhận lại đơn hàng và địa chỉ của bạn.</p> <p>Trân trọng cảm ơn.</p>"
+    },
+    {
+      "title": "Giao hàng & Đổi trả",
+      "html": "<p>Chính sách Đổi trả sản phẩm và dịch vụ của Wolf Arch quy định các lý do chấp nhận, yêu cầu cho sản phẩm được đổi hàng và thời gian xử lý đổi hàng cho khách hàng.&nbsp;&nbsp;</p> <p><span><strong>Trong mọi trường hợp, Wolf Arch không áp dụng trả hàng dưới mọi hình thức.</strong>&nbsp;&nbsp;</span></p> <p><span><strong>1.&nbsp; Lý do chấp nhận đổi hàng</strong>&nbsp;&nbsp;</span></p> <p>-&nbsp;Sản phẩm bị giao sai số lượng, kích cỡ,&nbsp;mẫu mã,... so với đơn đặt hàng.&nbsp;&nbsp;</p> <p>-&nbsp;Sản phẩm bị hỏng do lỗi của nhà sản xuất (hỏng hóc về kỹ thuật, lỗi về thiết kế, nội dung, khác biệt so với tiêu chuẩn chất lượng đã công bố của nhà sản xuất) hoặc lỗi trong quá trình vận chuyển (bị biến dạng, trầy xước, vấy bẩn, nứt vỡ v.v.).&nbsp;&nbsp;</p> <p><span><strong>2.&nbsp; Điều kiện đổi sản phẩm</strong>&nbsp;&nbsp;</span></p> <p>-&nbsp;Sản phẩm còn nguyên tem mác, bao bì.&nbsp;&nbsp;</p> <p>-&nbsp;Sản phẩm không bị dơ bẩn, không qua giặt là, không có mùi lạ, không có dấu hiệu đã qua sử dụng.&nbsp;&nbsp;</p> <p><span><strong>3. Quy định về thời gian thông báo và gửi sản phẩm đổi hàng</strong>&nbsp;&nbsp;</span></p> <p><span><strong>- Thời gian thông báo đổi trả</strong>:&nbsp;&nbsp;&nbsp;</span></p> <p>+ Đối với trường hợp thiếu sản phẩm, quà tặng hoặc lỗi do nhà sản xuất, Khách hàng vui lòng thông báo cho Bộ phận CSKH trong vòng 48h kể từ khi nhận sản phẩm.&nbsp;&nbsp;</p> <p>+ Đối với các lỗi do quá trình vận chuyển: Tại thời điểm nhận hàng khi phát hiện thùng đựng hàng hoặc bao bì bọc hàng có dấu hiệu bất thường (rách, bẩn…ảnh hưởng tới sản phẩm bên trong), khách hàng vui lòng THÔNG BÁO NGAY cho nhân viên vận chuyển và bộ phận CSKH của công ty.&nbsp;&nbsp;</p> <p>+ Nếu vượt quá thời gian quy định trên, Wolf Arch sẽ không nhận đổi sản phẩm với bất kì lý do nào.&nbsp;&nbsp;</p> <p><span><strong>- Thời gian kiểm tra và đánh giá yêu cầu đổi hàng:</strong> Đối với các yêu cầu đổi hàng, Wolf Arch </span>sẽ tiến hành kiểm tra &amp;&nbsp; đánh giá sản phẩm và thông báo kết quả và phương án giải quyết đổi hàng đến khách hàng trong vòng 48 giờ làm việc.&nbsp;&nbsp;</p> <p><span><strong>- Thời gian gửi chuyển trả sản phẩm</strong>: trong vòng 7 ngày kể từ khi nhận sản phẩm (tính theo ngày hoặc dấu bưu điện).&nbsp;&nbsp;</span></p> <p>- Trong trường hợp hết hàng, Wolf Arch sẽ hỗ trợ cho Quý khách đổi sang mẫu khác đồng giá&nbsp;&nbsp;</p> <p>- Trong trường hợp sản phẩm đổi mới có giá cao hơn, Quý khách vui lòng thanh toán phần tiền chênh lệch.&nbsp;&nbsp;</p> <p>- Chi phí vận chuyển đổi hàng với những hàng lỗi do phía nhà sản xuất sẽ do Everon chi trả&nbsp;&nbsp;</p> <p><span><strong>IV. Các bước thực hiện đổi hàng:</strong>&nbsp;&nbsp;</span></p> <p>-&nbsp;Bước 1: Liên hệ kênh bán hàng online đã đặt hàng để đăng ký đổi hàng&nbsp;&nbsp;</p> <p>- Bước 2: Đóng gói sản phẩm, quà khuyến mại (nếu có) kèm theo hoá đơn GTGT nếu có.&nbsp;&nbsp;</p> <p>- Bước 3: Gửi về địa chỉ Wolf Arch</p> <p>+ Sản phẩm đổi mới sẽ được gửi đi ngay sau khi chúng tôi nhận được hàng trả về.&nbsp;&nbsp;</p>"
+    }
+  ],
+  "coupons": [
+    "WOLF10K",
+    "WOLF30K",
+    "WOLF50K",
+    "ZALOPAY25K",
+    "SHOPEEPAY026"
+  ],
+  "deals": [
+    "giuong-ngu-go-cao-su-takayama-mau-nau",
+    "giuong-ngu-go-cong-nghiep-provence-mau-go-6ft",
+    "ban-ca-phe-go-cong-nghiep-maribo-mau-go-co-hoc",
+    "ban-ca-phe-go-cong-nghiep-maria-mau-trang-w80xd50xh42-2cm",
+    "ghe-thu-gian-nhua-como-mau-vang-w77-5xd80-5xh66cm",
+    "sofa-giuong-polyester-kimmy-mau-xanh-la-nhat-w195xd98xh86-cm",
+    "sofa-bang-vai-gia-da-tommy-mau-nau-w194xd78xh84cm",
+    "sofa-don-go-cao-su-takayama-mau-nau-w79xd75-5xh73-5cm"
+  ],
+  "home": {
+    "slides": [
+      {
+        "href": "/collections/all",
+        "small": "Cảm hứng thiết kế",
+        "title": "Thiết kế không gian mơ ước của bạn, theo từng phòng một",
+        "content": "Chúng tôi chuyên tạo ra nội thất cá nhân, tiện dụng và phong cách phản ánh tầm nhìn độc đáo của bạn.",
+        "button": "Khám phá thêm",
+        "image": "/images/slider_1.webp"
+      },
+      {
+        "href": "/collections/all",
+        "small": "Sáng tạo không giới hạn",
+        "title": "Thiết kế độc đáo",
+        "content": "Mỗi dự án là một câu chuyện, mỗi thiết kế là một tác phẩm nghệ thuật độc lập.",
+        "button": "Khám phá thêm",
+        "image": "/images/slider_2.webp"
+      }
+    ],
+    "about": {
+      "small": "Về chúng tôi",
+      "title": "Tạo ra những <span>không gian đẹp</span>",
+      "paragraphs": [
+        "Với hơn 15 năm kinh nghiệm trong lĩnh vực kiến trúc, chúng tôi đã tạo ra hàng trăm dự án ấn tượng trên toàn quốc. Mỗi dự án của chúng tôi là sự kết hợp hoàn hảo giữa thẩm mỹ, chức năng và bền vững.",
+        "Đội ngũ kiến trúc sư và nhà thiết kế của chúng tôi luôn sẵn sàng biến ý tưởng của bạn thành hiện thực, tạo ra những không gian sống và làm việc tuyệt vời."
+      ],
+      "stats": [
+        {
+          "number": "500+",
+          "label": "Dự án hoàn thành"
+        },
+        {
+          "number": "50+",
+          "label": "Giải thưởng"
+        },
+        {
+          "number": "100%",
+          "label": "Hài lòng khách hàng"
+        }
+      ],
+      "images": [
+        "/images/index_about_img_1.webp",
+        "/images/index_about_img_2.webp",
+        "/images/index_about_img_3.webp",
+        "/images/index_about_img_4.webp"
+      ],
+      "button": {
+        "text": "Tìm hiểu thêm",
+        "href": "/gioi-thieu"
+      }
+    },
+    "why": {
+      "small": "Tại sao chọn chúng tôi",
+      "title": "Khám phá <span>giá trị chúng tôi mang lại</span> trong mỗi dự án",
+      "description": "Chúng tôi kết hợp sự sáng tạo, quy trình tối ưu và kinh nghiệm chuyên môn để mang đến những dự án chất lượng cao, bền vững và đạt chuẩn quốc tế. Từ ý tưởng đến thi công, đội ngũ chuyên gia luôn đồng hành để đảm bảo mỗi công trình đều vượt trên mong đợi.",
+      "items": [
+        {
+          "icon": "/images/index-why-reason-img-1.webp",
+          "title": "Kiến tạo Dấu ấn Độc bản",
+          "text": "Với chúng tôi, kiến trúc không chỉ là sự sắp đặt của gạch đá, mà là bản giao hưởng giữa không gian, ánh sáng và cảm xúc."
+        },
+        {
+          "icon": "/images/index-why-reason-img-2.webp",
+          "title": "Vẻ đẹp Thách thức Thời gian",
+          "text": "Một công trình hoàn mỹ không chỉ cần lộng lẫy ở hiện tại mà phải là một di sản vững bền cho mai sau."
+        },
+        {
+          "icon": "/images/index-why-reason-img-3.webp",
+          "title": "Tinh hoa từ Tâm huyết & Kinh nghiệm",
+          "text": "Đằng sau sự hoàn hảo của mỗi công trình là những trái tim nóng và khối óc tinh anh. Đội ngũ kiến trúc sư của chúng tôi – những người đã dành hơn 15 năm miệt mài sáng tạo"
+        },
+        {
+          "icon": "/images/index-why-reason-img-4.webp",
+          "title": "Hành trình Đồng hành Trọn vẹn",
+          "text": "Xây nhà là hành trình kiến tạo hạnh phúc, và chúng tôi vinh dự được trở thành người bạn tri kỷ trên con đường ấy."
+        }
+      ],
+      "images": [
+        "/images/index-why-img-1.webp",
+        "/images/index-why-img-2.webp",
+        "/images/index-why-img-3.webp",
+        "/images/index-why-img-4.webp"
+      ]
+    },
+    "service": {
+      "small": "Dịch vụ của chúng tôi",
+      "title": "Kiến tạo <span>Sự khác biệt</span> - Gói trọn mọi Ý tưởng",
+      "description": "Thổi hồn vào không gian với dịch vụ thiết kế nội thất độc bản, nơi mọi mong muốn của bạn được lắng nghe và hiện thực hóa. Chúng tôi đồng hành cùng bạn từ khâu định hình ý tưởng cho đến ngày hoàn thiện từng chi tiết lắp đặt cuối cùng.",
+      "items": [
+        {
+          "image": "/images/index-service-img-1.webp",
+          "title": "Thiết kế Kiến trúc Độc bản",
+          "text": "Mỗi bản vẽ là một tác phẩm 'may đo' riêng biệt, kết tinh từ tư duy thẩm mỹ đột phá và sự thấu hiểu sâu sắc lối sống của gia chủ.",
+          "href": "/"
+        },
+        {
+          "image": "/images/index-service-img-2.webp",
+          "title": "Nghệ thuật Sắp đặt Nội thất",
+          "text": "Thổi hồn vào không gian bằng sự giao thoa tinh tế giữa ánh sáng, chất liệu và màu sắc.",
+          "href": "/"
+        },
+        {
+          "image": "/images/index-service-img-3.webp",
+          "title": "Thi công Xây dựng Trọn gói",
+          "text": "Hiện thực hóa giấc mơ từ bản vẽ ra đời thực với sự chính xác tuyệt đối.",
+          "href": "/"
+        },
+        {
+          "image": "/images/index-service-img-4.webp",
+          "title": "Quy hoạch & Cảnh quan Sân vườn",
+          "text": "Mang hơi thở thiên nhiên len lỏi vào từng ngóc ngách sống.",
+          "href": "/"
+        }
+      ],
+      "button": {
+        "text": "Xem thêm dịch vụ",
+        "href": "/dich-vu"
+      }
+    },
+    "project": {
+      "small": "Dự án nổi bật",
+      "title": "Dấu ấn Sáng tạo - <span>Tuyên ngôn Phong cách</span>",
+      "description": "Khám phá bộ sưu tập đa sắc màu của chúng tôi: nơi hội tụ từ những tổ ấm bình yên được chạm khắc tinh tế, đến những không gian thương mại đẳng cấp, nơi công năng và nghệ thuật giao hòa tuyệt đối.",
+      "projects": [
+        "nha-hien-dai-1-tang-tai-da-nang-to-am-ly-tuong-cho-gia-dinh",
+        "thiet-ke-nha-hien-dai-va-sang-trong-tai-da-nang",
+        "thanh-house-to-am-hien-dai-3-phong-ngu-cho-cap-doi-tre-tai-quang-tri",
+        "a-stay-in-cici-quang-cong-tp-hue",
+        "garden-house-1-to-am-nghi-duong-xanh-mat-tai-tay-ninh-danh-cho-vo-chong-tre"
+      ],
+      "button": {
+        "text": "Xem thêm Dự án",
+        "href": "du-an"
+      }
+    },
+    "procedure": {
+      "small": "Quy trình thực hiện",
+      "title": "Từ Bản vẽ Sơ phác đến <span>Công trình Hoàn thiện</span>",
+      "description": "Quy trình thiết kế khép kín của chúng tôi sẽ là kim chỉ nam dẫn lối cho bạn: từ bước phác thảo concept, phát triển ý tưởng cho đến hiện thực hóa không gian sống đẳng cấp.",
+      "steps": [
+        {
+          "icon": "/images/index-procedure-img-step-1.webp",
+          "title": "01. Khơi nguồn Cảm hứng & Thấu hiểu",
+          "text": "Chúng tôi bắt đầu bằng việc lắng nghe những mong muốn sâu kín và phong cách sống của bạn, để thấu cảm và định hình nên 'linh hồn' cho không gian tương lai."
+        },
+        {
+          "icon": "/images/index-procedure-img-step-2.webp",
+          "title": "02. Phác họa Giấc mơ & Concept",
+          "text": "Từ những ý tưởng sơ khởi, các kiến trúc sư tài hoa sẽ 'vẽ' nên giấc mơ của bạn bằng ngôn ngữ của hình khối và ánh sáng."
+        },
+        {
+          "icon": "/images/index-procedure-img-step-3.webp",
+          "title": "03. Tinh chỉnh Chi tiết & Kỹ thuật",
+          "text": "Chúng tôi chuyển hóa những ý tưởng bay bổng thành hệ thống bản vẽ kỹ thuật chính xác tuyệt đối, kết hợp cùng sự tuyển chọn khắt khe về vật liệu để đảm bảo công năng và thẩm mỹ song hành."
+        },
+        {
+          "icon": "/images/index-procedure-img-step-4.webp",
+          "title": "04. Hiện thực hóa & Trao gửi",
+          "text": "Đội ngũ thi công lành nghề biến bản vẽ thành công trình hiện hữu vững chãi và tinh tế. Khoảnh khắc trao tay chiếc chìa khóa là lời cam kết trọn vẹn cho một tổ ấm viên mãn."
+        }
+      ]
+    },
+    "blog": {
+      "small": "Tin mới nhất",
+      "title": "Góc nhìn &amp; <span>Xu hướng</span>",
+      "description": "Khởi đầu hành trình sáng tạo không gian sống. Khám phá kho kiến thức đa dạng của chúng tôi, bao gồm các bí quyết thiết kế thực tiễn và những xu hướng nội thất dẫn đầu thị trường.",
+      "articles": [
+        "4-nguyen-tac-thiet-ke-noi-that-cua-nguoi-bac-au",
+        "goi-y-ung-dung-be-mat-bong-trong-khong-gian-noi-that",
+        "gieng-troi-hoi-tho-thien-nhien-trong-moi-cong-trinh",
+        "nhung-cong-trinh-cao-tang-voi-ve-ngoai-an-tuong-cua-big",
+        "national-biodiversity-pavilion-chiec-cau-noi-giua-con-nguoi-va-cac-loai-sinh-vat-tren-trai-dat",
+        "hinh-tuong-rong-trong-kien-truc-di-tich-co-do-hue"
+      ]
+    },
+    "contact": {
+      "title": "Sẵn sàng bắt đầu dự án của bạn?",
+      "content": [
+        "Liên hệ với chúng tôi ngay hôm nay để tư vấn miễn phí về dự án kiến trúc của bạn.",
+        "Đội ngũ chuyên gia của chúng tôi sẵn sàng giúp bạn."
+      ],
+      "buttons": [
+        {
+          "text": "Liên hệ ngay",
+          "href": "/lien-he"
+        },
+        {
+          "text": "Xem portfolio",
+          "href": "/blogs/all"
+        }
+      ]
+    }
+  },
+  "about": {
+    "vision": {
+      "small": "Tầm nhìn",
+      "title": "Phía sau những <span>Bản vẽ Hoàn mỹ</span>",
+      "description": "Khám phá thế giới sáng tạo của chúng tôi qua chuỗi dự án đa dạng. Đó là sự kết hợp giữa những tổ ấm được chế tác tỉ mỉ đến từng chi tiết và những không gian thương mại hiện đại, tối ưu hóa phong cách làm việc.",
+      "items": [
+        {
+          "icon": "/images/about-vision-img-1.webp",
+          "title": "Tầm nhìn",
+          "text": "Trở thành biểu tượng của kiến trúc nghệ thuật đương đại, nơi mỗi công trình được sinh ra không chỉ để ở, mà để trở thành một di sản sống động. Chúng tôi khát khao kiến tạo những không gian trường tồn, nơi vẻ đẹp thẩm mỹ và giá trị nhân văn giao hòa, thách thức mọi giới hạn của thời gian."
+        },
+        {
+          "icon": "/images/about-vision-img-2.webp",
+          "title": "Sứ mệnh",
+          "text": "Sứ mệnh của chúng tôi là 'thổi hồn' vào những vật liệu vô tri, biến gạch đá thành cảm xúc. Chúng tôi cam kết mang đến những giải pháp không gian 'độc bản', được may đo tỉ mỉ từ chính câu chuyện và khát vọng của gia chủ, để ngôi nhà thực sự là nơi nuôi dưỡng và chữa lành tâm hồn."
+        }
+      ]
+    }
+  },
+  "meta": {
+    "title": "Wolf Arch",
+    "description": "Wolf Arch là một công ty kiến ​​trúc tiên phong, nổi tiếng với phương pháp thiết kế sáng tạo, nơi sự sáng tạo hòa quyện cùng công năng."
+  }
+}
