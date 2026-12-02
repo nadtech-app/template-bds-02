@@ -1,3 +1,4 @@
+import { StatCount } from "@/components/stat-count";
 import { site } from "@/lib/data";
 import { Container, GoldButton, SectionTitle } from "./common";
 
@@ -18,7 +19,7 @@ export function AboutSection({ withButton = true }: { withButton?: boolean }) {
           <div className="my-4 grid grid-cols-3 gap-3">
             {a.stats.map((s) => (
               <div key={s.label}>
-                <div className="text-3xl font-extrabold text-gold">{s.number}</div>
+                <div className="text-3xl font-extrabold text-gold"><StatCount value={s.number} /></div>
                 <div className="text-sm">{s.label}</div>
               </div>
             ))}
